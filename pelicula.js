@@ -57,9 +57,24 @@
       if (film.readyState >= 2) showFilm();
       if (film.readyState >= 1) ready();
       else film.addEventListener("loadedmetadata", ready, { once: true });
+      // iOS Safari loads and paints nothing until the video has played once. The film is muted and has no
+      // audio track, so WebKit (iOS 10+) lets play() run without a tap; play, then pause, then scroll seeks.
+      // If play() is refused anyway, the first tap or click tries again.
+      var primed = false;
+      function prime() {
+        if (primed) return;
+        var p;
+        try { p = film.play(); } catch (e) { return; }
+        function done() { primed = true; film.pause(); if (!dur) ready(); else update(); }
+        if (p && p.then) p.then(done).catch(function () { /* wait for a tap */ });
+        else done();
+      }
+      window.addEventListener("touchend", prime, { passive: true });
+      window.addEventListener("click", prime);
       window.addEventListener("scroll", update, { passive: true });
       window.addEventListener("resize", update);
       update();
+      prime();
       requestAnimationFrame(smooth);
     })();
 
