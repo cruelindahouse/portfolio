@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Daniel Montesdeoca, AI Implementation and Adoption in Operations</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Building automation into the work people already do, starting from the workflow. Built inside a property restoration company.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://danielmontesdeoca.net/">
+  <meta property="og:title" content="Daniel Montesdeoca, AI Implementation and Adoption in Operations">
+  <meta property="og:description" content="Building automation into the work people already do, starting from the workflow. Built inside a property restoration company.">
+  <meta property="og:image" content="https://danielmontesdeoca.net/pelicula/agua_fuego_poster.jpg">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="skip" href="#track">Skip to content</a>
+  <header class="bar">
+    <span>Daniel Montesdeoca</span>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#demo">Try it</a>
+      <a href="https://www.linkedin.com/in/danielmontesdeocaai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="track" id="track" aria-label="Opening" tabindex="-1">
+      <div class="stage">
+        <img class="poster" src="pelicula/agua_fuego_poster.jpg" alt="An isometric miniature house before water and fire damage." loading="eager" fetchpriority="high">
+        <video id="film" src="pelicula/agua_fuego.mp4" poster="pelicula/agua_fuego_poster.jpg" muted playsinline preload="auto" aria-hidden="true"></video>
+        <div class="chapters">
+          <div class="ch" data-on="true">
+            <h1 class="title">
+              <span class="title-line"><span class="word">AI</span></span>
+              <span class="title-line"><span class="word">Implementation</span></span>
+              <span class="title-line"><span class="word">and</span> <span class="word">Adoption</span></span>
+              <span class="title-line"><span class="word">in</span> <span class="word">Operations</span></span>
+            </h1>
+            <p class="sub">Building automation into the work people already do, starting from the workflow.</p>
+            <p class="sub">Built inside a property restoration company: field crews, insurance estimates, job files.</p>
+          </div>
+          <div class="ch" data-on="false">
+            <p class="label">Water</p>
+            <h2 class="h2">Water gets in first</h2>
+          </div>
+          <div class="ch" data-on="false">
+            <p class="label">Fire</p>
+            <h2 class="h2">Then something catches</h2>
+          </div>
+          <div class="ch" data-on="false">
+            <p class="label">The work</p>
+            <h2 class="h2">I build the systems that file it</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" id="work" aria-labelledby="proof-01">
+      <figure class="proof-photo">
+        <img src="fotos/caso_a.jpg" alt="A water-stained lab report on a clipboard with a yellow note reading 42 min" width="1200" height="1200" loading="lazy">
+      </figure>
+      <div class="proof-copy">
+        <p class="proof-index">01</p>
+        <h2 class="proof-title" id="proof-01">Lab reports, filed the day they land</h2>
+        <p class="proof-dry">The lab sends the report. On Sep 28, 2026 it was in the job file forty-two minutes later. If one field does not match, nothing moves.</p>
+        <dl class="sheet">
+            <div class="sheet-row"><dt>PROBLEM</dt><dd>Each lab report reached the job file only when a person filed it by hand.</dd></div>
+            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>Rules, a control that stops the run, and a daily read-only check.</dd></div>
+            <div class="sheet-row"><dt>WHERE THE AI IS</dt><dd>An agent reads the report and files it. The note to the estimator is sent by a person.</dd></div>
+            <div class="sheet-row"><dt>LIMIT</dt><dd>From lab to job file: 18.5 days on average before (8 reports), 0.6 after (52 reports, Aug 28 to Nov 25, 2026). Filing is still on demand.</dd></div>
+            <div class="sheet-row"><dt>WHO IT SERVES</dt><dd>Each job&rsquo;s estimator and supervisor get the report and a note in the job file they already work in.</dd></div>
+            <div class="sheet-row"><dt>ON RECORD</dt><dd><a href="https://www.linkedin.com/posts/danielmontesdeocaai_from-itel-email-to-a-controlled-rms-workflow-ugcPost-7483571409068183552-TIRz" target="_blank" rel="noopener noreferrer">Posted on LinkedIn, Jul 16, 2026</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-02">
+      <figure class="proof-photo">
+        <img src="fotos/caso_b.jpg" alt="A moving box of tagged household items with a yellow note reading 10 controls" width="1200" height="1200" loading="lazy">
+      </figure>
+      <div class="proof-copy">
+        <p class="proof-index">02</p>
+        <h2 class="proof-title" id="proof-02">Inventory, cleared before the estimate leaves</h2>
+        <p class="proof-dry">Rules clear the obvious lines. The model decides the ambiguous ones. Nothing leaves without passing the gate.</p>
+        <dl class="sheet">
+            <div class="sheet-row"><dt>PROBLEM</dt><dd>Inventory lines are obvious or ambiguous, and every estimate has to be checked before it goes out.</dd></div>
+            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>Rules, a model for the ambiguous lines, and a send gate with 10 controls, up from 6 on Aug 27, 2026. 4 estimates sent to project managers on live insurance claims.</dd></div>
+            <div class="sheet-row"><dt>WHERE THE AI IS</dt><dd>The model decides the ambiguous lines. Rules take the obvious ones.</dd></div>
+            <div class="sheet-row"><dt>LIMIT</dt><dd>On lines the rules never saw, the model matches the estimator's code 49% of the time, under my 65% bar. One reference job, Oct 15, 2026.</dd></div>
+            <div class="sheet-row"><dt>WHO IT SERVES</dt><dd>Project managers get each estimate by email, ready to review. The estimating director proposed training a second estimator on it.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="demo" id="demo" aria-labelledby="demo-title">
+      <div class="demo-inner">
+        <p class="demo-label">TRY IT</p>
+        <h2 id="demo-title">Run the gate yourself</h2>
+        <p class="demo-intro">Ten invented lines from one burned room. Rules take the obvious ones, the model takes the rest, a person checks what the model is unsure of, and the gate decides if the estimate can leave. Nothing leaves your browser.</p>
+        <div class="demo-actions">
+          <button class="demo-run" type="button">Run</button>
+          <button class="demo-reset" type="button">Reset</button>
+        </div>
+        <p class="demo-status" aria-live="polite">Not run yet.</p>
+        <ol class="demo-list">
+          <li class="demo-row">
+            <span class="demo-number">1</span>
+            <div>
+              <p>Dinner plates, set of 8</p>
+              <p class="demo-room">Kitchen</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">2</span>
+            <div>
+              <p>Coffee maker</p>
+              <p class="demo-room">Kitchen</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">3</span>
+            <div>
+              <p>Sofa, 3-seat</p>
+              <p class="demo-room">Living room</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">4</span>
+            <div>
+              <p>Books, about 40</p>
+              <p class="demo-room">Living room</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">5</span>
+            <div>
+              <p>Table lamp</p>
+              <p class="demo-room">Bedroom</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">6</span>
+            <div>
+              <p>Framed photo, 16x20</p>
+              <p class="demo-room">Living room</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">7</span>
+            <div>
+              <p>Wool rug, 5x8</p>
+              <p class="demo-room">Living room</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">8</span>
+            <div>
+              <p>Electric guitar</p>
+              <p class="demo-room">Bedroom</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+              <div class="demo-person" hidden>
+                <p>The case smells of smoke. Does the guitar play?</p>
+                <div class="demo-actions">
+                  <button type="button" data-demo-answer="yes">It plays</button>
+                  <button type="button" data-demo-answer="no">It does not play</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">9</span>
+            <div>
+              <p>Toy bin</p>
+              <p class="demo-room">Bedroom</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+              <div class="demo-person" hidden>
+                <p>Does the plush smell of smoke?</p>
+                <div class="demo-actions">
+                  <button type="button" data-demo-answer="yes">It smells</button>
+                  <button type="button" data-demo-answer="no">No smell</button>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="demo-row">
+            <span class="demo-number">10</span>
+            <div>
+              <p>Packing labor</p>
+              <p class="demo-room">All rooms</p>
+              <span class="demo-coverage" hidden></span>
+              <div class="demo-detail" hidden>
+                <p class="demo-decider"></p>
+                <p class="demo-decision"></p>
+                <p class="demo-reason"></p>
+              </div>
+            </div>
+          </li>
+        </ol>
+        <div class="demo-gate">
+          <p class="demo-label demo-gate-title" hidden>The gate · 4 of its 10 controls</p>
+          <ul class="demo-controls" hidden>
+            <li class="demo-control"><span>Every line carries its note</span><strong></strong></li>
+            <li class="demo-control"><span>Hours billed match the note</span><strong></strong></li>
+            <li class="demo-control"><span>Lines numbered 1 to N, no gaps</span><strong></strong></li>
+            <li class="demo-control"><span>Every line sits under Contents</span><strong></strong></li>
+          </ul>
+          <div class="demo-gate-result" aria-live="polite" tabindex="-1">
+            <p class="demo-gate-message"></p>
+            <div class="demo-gate-reasons"></div>
+          </div>
+          <p class="demo-honesty">Model answers were computed in advance on this sample. In production the model runs on every estimate. On lines the rules never saw it matches the estimator 49% of the time, so unsure lines go to a person.</p>
+        </div>
+        <div class="demo-breaks">
+          <p class="demo-label">BREAK SOMETHING</p>
+          <div class="demo-actions">
+            <button type="button" data-demo-break="note" aria-pressed="false">Delete a note</button>
+            <button type="button" data-demo-break="hours" aria-pressed="false">Bill 3 hours</button>
+            <button type="button" data-demo-break="number" aria-pressed="false">Skip a number</button>
+            <button type="button" data-demo-break="coverage" aria-pressed="false">Move a line to the house</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-03">
+      <figure class="proof-photo">
+        <img src="fotos/caso_c.jpg" alt="A stack of job folders with one missing tab and a yellow note reading 27 jobs" width="1200" height="1200" loading="lazy">
+      </figure>
+      <div class="proof-copy">
+        <p class="proof-index">03</p>
+        <h2 class="proof-title" id="proof-03">Mitigation files, checked for what is missing</h2>
+        <p class="proof-dry">I checked 27 jobs against the field app, project manager by project manager. It took three minutes.</p>
+        <dl class="sheet">
+            <div class="sheet-row"><dt>PROBLEM</dt><dd>Knowing what each mitigation file is missing, project manager by project manager.</dd></div>
+            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>A script that checks each job against the field app, and a step-by-step guide for a water loss.</dd></div>
+            <div class="sheet-row"><dt>WHERE THE AI IS</dt><dd>Not in the check. It is a script.</dd></div>
+            <div class="sheet-row"><dt>LIMIT</dt><dd>Measured once, Sep 25, 2026: 3 min 8 s end to end.</dd></div>
+            <div class="sheet-row"><dt>WHO IT SERVES</dt><dd>Built around the estimating director&rsquo;s job tracker. The step-by-step guide went to him and the training lead.</dd></div>
+            <div class="sheet-row"><dt>NEXT</dt><dd>The same approach drafts mitigation estimates, reviewed by a senior estimator.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="proof" aria-labelledby="proof-04">
+      <figure class="proof-photo">
+        <img src="fotos/caso_d.jpg" alt="A card catalog drawer of sourced index cards with a yellow note reading 51 of 58" width="1200" height="1200" loading="lazy">
+      </figure>
+      <div class="proof-copy">
+        <p class="proof-index">04</p>
+        <h2 class="proof-title" id="proof-04">Search research, with the source attached</h2>
+        <p class="proof-dry">Fifty-eight questions from the marketing lead's brief. Agents pulled the sources; fifty-one questions got an answer that cites one.</p>
+        <dl class="sheet">
+            <div class="sheet-row"><dt>PROBLEM</dt><dd>Search questions about water losses need answers that can be checked.</dd></div>
+            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>Research agents over a year of water-loss jobs, their field notes, and six months of search terms.</dd></div>
+            <div class="sheet-row"><dt>WHERE THE AI IS</dt><dd>Agents pull each quote and keep its source.</dd></div>
+            <div class="sheet-row"><dt>LIMIT</dt><dd>7 of 58 not counted: 2 have no source, 3 rest on one case, 2 are my reading.</dd></div>
+            <div class="sheet-row"><dt>WHO IT SERVES</dt><dd>The marketing lead asked for it and marked it up for her ad campaign and case study, Oct 7, 2026.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <div class="approach-inner">
+        <p class="approach-label">HOW I START</p>
+        <h2 id="approach-title">Before I build, I ask</h2>
+        <p class="approach-dry">In the first conversation with the people who decide, I ask four things.</p>
+        <ol class="asks">
+          <li>Where does most of your money come in?</li>
+          <li>Which area holds the rest back from your goals?</li>
+          <li>Which manual work on the computer takes your team the most time?</li>
+          <li>Which processes, timelines and internal rules can&rsquo;t change?</li>
+        </ol>
+        <p class="approach-body">Then I decide what needs AI and what doesn&rsquo;t. Here, working in the office and in the field showed me the estimate was what held things back. It decides how much money a job brings in.</p>
+        <dl class="sheet">
+            <div class="sheet-row"><dt>STAYS WITH PEOPLE</dt><dd>I left deciding and designing the system without AI on purpose. Without clean data and clear goals, it makes too many mistakes. A person checks what it produces.</dd></div>
+            <div class="sheet-row"><dt>MEASURED</dt><dd>Before and after. Case 01: 18.5 days from lab to job file before, 0.6 after. Case 02: the model matches the estimator 49% of the time, under the 65% bar I set before measuring.</dd></div>
+            <div class="sheet-row"><dt>WHERE IT LIVES</dt><dd>Inside what people already use. The lab report lands in the job file; the estimate reaches the project manager by email.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-title">
+      <h2 id="close-title">Starting from the workflow rather than the tool.</h2>
+      <div class="close-links">
+        <a href="https://www.linkedin.com/in/danielmontesdeocaai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="pelicula.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
