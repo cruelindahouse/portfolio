@@ -91,7 +91,7 @@
         <p class="proof-dry">Rules clear the obvious lines. The model decides the ambiguous ones. Nothing leaves without passing the gate.</p>
         <dl class="sheet">
             <div class="sheet-row"><dt>PROBLEM</dt><dd>Inventory lines are obvious or ambiguous, and every estimate has to be checked before it goes out.</dd></div>
-            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>Rules, a model for the ambiguous lines, and a send gate with 10 controls, up from 6 on Aug 27, 2026. 4 estimates sent to project managers on live insurance claims.</dd></div>
+            <div class="sheet-row"><dt>WHAT I BUILT</dt><dd>Rules, a model for the ambiguous lines, and a send gate with 11 controls, up from 6 on Aug 27, 2026. 4 estimates sent to project managers on live insurance claims.</dd></div>
             <div class="sheet-row"><dt>WHERE THE AI IS</dt><dd>The model decides the ambiguous lines. Rules take the obvious ones.</dd></div>
             <div class="sheet-row"><dt>LIMIT</dt><dd>On lines the rules never saw, the model matches the estimator's code 49% of the time, under my 65% bar. One reference job, Oct 15, 2026.</dd></div>
             <div class="sheet-row"><dt>WHO IT SERVES</dt><dd>Project managers get each estimate by email, ready to review. The estimating director proposed training a second estimator on it.</dd></div>
@@ -256,7 +256,7 @@
           </li>
         </ol>
         <div class="demo-gate">
-          <p class="demo-label demo-gate-title" hidden>The gate · 4 of its 10 controls</p>
+          <p class="demo-label demo-gate-title" hidden>The gate · 4 of its 11 controls run here</p>
           <ul class="demo-controls" hidden>
             <li class="demo-control"><span>Every line carries its note</span><strong></strong></li>
             <li class="demo-control"><span>Hours billed match the note</span><strong></strong></li>
@@ -277,6 +277,22 @@
             <button type="button" data-demo-break="number" aria-pressed="false">Skip a number</button>
             <button type="button" data-demo-break="coverage" aria-pressed="false">Move a line to the house</button>
           </div>
+        </div>
+        <div class="demo-record">
+          <p class="demo-label">ON RECORD</p>
+          <p>Oct 6, 2026: the gate passed all 10 controls it had then at 4:31 PM, the estimate went to the project manager at 4:33 PM, and the project manager approved it by email at 4:52 PM. The approval is tied to that exact PDF by its fingerprint (SHA-256, starts 1964c148); any change sends it back through the gate. From the job record the system writes, with job number, names and amounts removed.</p>
+        </div>
+        <div class="demo-prod">
+          <p class="demo-label">The other 7, only in production</p>
+          <ul class="demo-controls">
+            <li class="demo-control"><span>Prices come from the project&rsquo;s own price list</span></li>
+            <li class="demo-control"><span>Job costing adds up to the actual cost</span></li>
+            <li class="demo-control"><span>Workbook and estimate match to the cent, line by line</span></li>
+            <li class="demo-control"><span>PDF and export are the same version</span></li>
+            <li class="demo-control"><span>Only 3 files go out, never the internal review</span></li>
+            <li class="demo-control"><span>The inventory check runs again on today&rsquo;s workbook</span></li>
+            <li class="demo-control"><span>Checked against every total-loss list, added Dec 9, 2026</span></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -341,6 +357,7 @@
     <section class="close" aria-labelledby="close-title">
       <h2 id="close-title">Starting from the workflow rather than the tool.</h2>
       <div class="close-links">
+        <a class="close-mail" href="mailto:daniel.montesdeoca@hotmail.com">daniel.montesdeoca@hotmail.com</a>
         <a href="https://www.linkedin.com/in/danielmontesdeocaai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </section>

@@ -31,7 +31,7 @@
       ];
       people.forEach(function (p) { p.box = rows[p.line].querySelector(".demo-person"); });
       var lines, started = false, running = false, answers = {}, activeBreak = null;
-      var timer = null;
+      var timer = null, nextTimer = null;
       var order = [0, 1, 2, 3, 4, 9, 5, 6, 7, 8];
 
       function makeLines() {
@@ -156,7 +156,14 @@
             status.textContent = left.length ? "Waiting for a person on " + lineList(left) + "." : "All lines resolved.";
             render();
             gate();
-            goNext();
+            // Mark the answered line. After the last answer, keep that line on screen with the gate under it,
+            // so the visitor sees what the answer changed before reading the verdict.
+            var row = rows[p.line];
+            row.classList.add("is-just-answered");
+            window.clearTimeout(nextTimer);
+            nextTimer = window.setTimeout(function () { row.classList.remove("is-just-answered"); }, 1600);
+            if (left.length) { goNext(); }
+            else { show(row, "start"); result.focus({ preventScroll: true }); }
           });
         });
       });
@@ -180,7 +187,10 @@
       });
       demo.querySelector(".demo-reset").addEventListener("click", function () {
         window.clearTimeout(timer);
+        window.clearTimeout(nextTimer);
         timer = null;
+        nextTimer = null;
+        rows.forEach(function (row) { row.classList.remove("is-just-answered"); });
         started = false;
         running = false;
         answers = {};

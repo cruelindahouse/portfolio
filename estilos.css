@@ -130,9 +130,14 @@
       grid-area: 1 / 1;
       min-width: 0;
       max-width: 100%;
-      transition: opacity 450ms ease, transform 450ms ease;
+      transition: opacity 450ms ease 180ms, transform 450ms ease 180ms;
     }
-    .ch[data-on="false"] { opacity: 0; transform: translateY(18px); pointer-events: none; }
+    .ch[data-on="false"] {
+      opacity: 0;
+      transform: translateY(18px);
+      pointer-events: none;
+      transition: opacity 150ms ease, transform 150ms ease;
+    }
     .title {
       font-size: clamp(50px, calc(5.8vw + 28.2px), 108px);
       max-width: none;
@@ -268,12 +273,14 @@
     .close h2 { font-size: clamp(36px, 7vw, 88px); }
     .close-links {
       display: flex;
-      gap: 32px;
+      flex-wrap: wrap;
+      gap: 16px 32px;
       margin-top: 32px;
       font-family: var(--f-mono);
       font-size: 13px;
       text-transform: uppercase;
     }
+    .close-links .close-mail { text-transform: none; overflow-wrap: anywhere; }
     @media (min-width: 1000px) {
       .proof {
         display: grid;
@@ -347,11 +354,16 @@
     .demo-person { margin-top: 12px; padding: 16px; background: var(--postit); color: var(--bg); }
     .demo-person .demo-actions { margin-top: 12px; }
     .demo-honesty { margin-top: 20px; }
+    .demo-record { margin-top: 28px; }
     .demo-gate { margin-top: 28px; }
     .demo-controls { padding: 0; margin: 16px 0; list-style: none; }
     .demo-control { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
     .demo-control span { min-width: 0; overflow-wrap: anywhere; }
     .demo-control strong { color: var(--text); flex-shrink: 0; font-weight: 500; }
+    .demo-row { transition: border-left-color 200ms ease; }
+    .demo-row.is-just-answered { border-left-color: var(--text); }
+    .demo-prod { margin-top: 28px; }
+    .demo-prod .demo-controls { margin-top: 0; }
     .demo-gate-result.is-stopped { padding: 16px; background: var(--postit); color: var(--bg); }
     .demo-gate-reasons p { margin-top: 8px; }
     .demo-breaks { margin-top: 28px; }
